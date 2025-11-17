@@ -84,8 +84,6 @@ python dbd_scraper.py
 
 ```python
 SEARCH_TERM = "0105553145553"  # เลขทะเบียนนิติบุคคล
-# หรือ
-SEARCH_TERM = "บริษัท ไทยเบฟเวอเรจ"  # ชื่อบริษัท
 ```
 
 ### ใช้เป็น Library
